@@ -47,11 +47,18 @@ document.addEventListener("DOMContentLoaded", () => {
     themeIcon.src = isDark ? darkLogos.theme : lightLogos.theme;
   }
 
-  toggleThemeButton.addEventListener("click", () => {
+  const toggleTheme = () => {
     const isDark = document.body.classList.toggle("dark-theme");
     localStorage.setItem("isDark", isDark);
-
     setTheme(isDark);
+  };
+
+  toggleThemeButton.addEventListener("click", toggleTheme);
+  toggleThemeButton.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      toggleTheme();
+    }
   });
 
   const loadTheme = () => {

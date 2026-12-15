@@ -174,7 +174,7 @@ footer,
 }
 
 .btn,
-.socila-content,
+.social-card,
 .btn-2,
 .btn-bg {
   border-radius: 0.7rem;
@@ -182,15 +182,15 @@ footer,
 }
 
 .btn,
-.socila-content,
+.social-card,
 .btn-2,
 .btn-bg,
 .wrapper h3 {
   font-weight: 600;
 }
 
-.btn, 
-.socila-content,
+.btn,
+.social-card,
 .btn-2,
 .btn-bg,
 .wrapper,
@@ -202,7 +202,7 @@ footer,
 .download-btn:hover {
   background-color: var(--cta-hover-color);
 }
-.socila-content,
+.social-card,
 .theme-btn,
 .download-btn:hover,
 .contact-btn:hover,
@@ -212,7 +212,7 @@ footer,
 }
 
 .btn:hover,
-.socila-content,
+.social-card:hover,
 .btn-2:hover,
 .project-wrapper:hover,
 .logo-container a:hover {
@@ -220,11 +220,24 @@ footer,
 }
 
 .btn:active,
-.socila-content,
+.social-card:active,
 .btn-2:active,
 .project-wrapper:active,
 .logo-container a:active {
   transform: scale(1);
+}
+
+.cta a.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.contact-btn {
+  background-color: var(--btn-bg-light);
+  color: #000000;
 }
 
 .contact-btn:hover,
@@ -286,7 +299,7 @@ article p,
 }
 
 
-.socila-content{
+.social-card {
   width: 125px;
   height: 44px;
   padding: 10px;
@@ -295,103 +308,28 @@ article p,
   align-items: center;
   justify-content: center;
   background-color: var(--btn-bg-light);
-  transition: background-color 0.3s ease;
+  transition: background-color 0.3s ease, transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
-
-
-
-
 
 /* Style each individual icon image */
 .social-media img {
   max-width: 100%;
   max-height: 100%;
+  display: block;
 }
-
-/* Add styles for any other social media icons you have */
-
-
-/* Style each individual icon by its class */
-.TikTok {
-  background-image: url("assets/Tiktok.png");
-}
-
-.Youtube {
-  background-image: url("assets/Youtube.png");
-}
-
-.Instagram {
-  background-image: url("assets/Instagram.png");
-}
-
-.Facebook {
-  background-image: url("assets/Facebook.png");
-}
-
-.Telegram {
-  background-image: url("assets/Telegram.png");
-}
-
-.VK {
-  background-image: url("assets/VK.png");
-}
-
-.X {
-  background-image: url("assets/X.png");
-}
-
-.Linkedin {
-  background-image: url("assets/Linkedin.png");
-}
-
-.Wechat {
-  background-image: url("assets/Wechat.png");
-}
-
-.Whatsup {
-  background-image: url("assets/Whatsup.png");
-}
-
-.Github {
-  background-image: url("assets/Github.png");
-}
-
-.Skype {
-  background-image: url("assets/Skype.png");
-}
-
-.Painterest {
-  background-image: url("assets/Painterest.png");
-}
-
-.Email {
-  background-image: url("assets/Email.png");
-}
-
-/* Add styles for any other social media icons you have */
-
-.social-media-container {
-  display: grid;
-  grid-template-columns: 1fr; /* Create a single column grid */
-  grid-gap: 1rem; /* Adjust the gap between icons */
-  margin-top: 1rem; /* Adjust the top margin as needed */
-  margin-bottom: 20px; /* Adjust the bottom margin as needed */
-}
-
 
 .social-media-container {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-evenly;
-  
-  gap: 1rem; /* Adjust the gap between icons */
-  margin-top: 1rem; /* Adjust the top margin as needed */
-  margin-bottom: 20px; /* Adjust the bottom margin as needed */
+  gap: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 20px;
 }
 
 .social-media {
-  width: 32px; /* Adjust the width of each icon */
-  height: 32px; /* Adjust the height of each icon */
+  width: 32px;
+  height: 32px;
 }
 
 
